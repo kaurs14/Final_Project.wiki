@@ -21,4 +21,4 @@ My code specifically design to show gravitational interaction between two- body 
 
 **Code Setup**
 ***
-User can use nbody.py file to run the program. This file call functions from setup.py where we stored initial parameters of the code then integrations will run from the integrate.py where both RK4 and Euler defined. 
+User can use nbody.py file to run the program. This file call functions from setup.py where we stored initial parameters of the code then integrations will run from the integrate.py where both RK4 and Euler defined. Finally, user can able to get output of the functions in the output.py file in the folder.

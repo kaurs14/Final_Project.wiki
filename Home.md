@@ -17,3 +17,4 @@ Firstly, I will use the Euler integration method to approximate the differential
 
 **Tests**
 ***
+My code specifically design to show gravitational interaction between two- body system. First test I checked is time reversible asymmetry of the N-body integrators. In this test forward and backward integrations of the orbit would end up on a same points in reverse time. During my test I figured RK4 integrator is time reversible but Euler integrator is not. 

@@ -19,3 +19,6 @@ Firstly, I will use the Euler integration method to approximate the differential
 ***
 My code specifically design to show gravitational interaction between two- body system. First test I checked is time reversible asymmetry of the N-body integrators. In this test forward and backward integrations of the orbit would end up on a same points in reverse time. During my test I figured RK4 integrator is time reversible but Euler integrator is not. In my second test I run if total energy of the system is conserved. In my last test I checked whether total angular momentum of the system is conserved.
 
+**Code Setup**
+***
+User can use nbody.py file to run the program. This file call functions from setup.py where we stored initial parameters of the code then integrations will run from the integrate.py where both RK4 and Euler defined. 
